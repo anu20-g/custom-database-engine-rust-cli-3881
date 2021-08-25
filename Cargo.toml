@@ -1,0 +1,9 @@
+[package]
+name = "custom-database-engine-rust-cli-3881"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.28", features = ["full"] }
+serde = "1.0"
+axum = "0.6"
